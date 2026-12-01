@@ -261,10 +261,6 @@ importers:
       typescript:
         specifier: ^6.0.0
         version: 6.0.3
-    optionalDependencies:
-      utf-8-validate:
-        specifier: ^5.0.10
-        version: 5.0.10
 
 packages:
 

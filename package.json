@@ -52,9 +52,6 @@
     "swc-loader": "^0.2.6",
     "webpack-bundle-analyzer": "^5.0.0"
   },
-  "optionalDependencies": {
-    "utf-8-validate": "^5.0.10"
-  },
   "devDependencies": {
     "@commitlint/cli": "^21.0.0",
     "@commitlint/config-conventional": "^21.0.0",
