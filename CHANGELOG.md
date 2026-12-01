@@ -4,7 +4,7 @@ All notable changes to this project will be documented in this file. See
 [conventional commits](https://www.conventionalcommits.org/) for commit
 guidelines.
 
-## Unreleased
+## 25.0.7 (2026-12-01)
 
 ### Fixes
 

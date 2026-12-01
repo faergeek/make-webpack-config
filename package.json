@@ -1,7 +1,7 @@
 {
   "type": "module",
   "name": "@faergeek/make-webpack-config",
-  "version": "25.0.6",
+  "version": "25.0.7",
   "exports": {
     ".": {
       "types": "./dist/index.d.ts",
