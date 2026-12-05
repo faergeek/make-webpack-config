@@ -187,7 +187,7 @@ importers:
     dependencies:
       '@faergeek/tiny-browser-hmr-webpack-plugin':
         specifier: ^1.2.7
-        version: 1.2.7(@types/node@26.6.11)(utf-8-validate@5.0.10)(webpack@5.113.0(@swc/core@1.16.22)(lightningcss@1.33.0)(postcss@8.5.33))
+        version: 1.2.7(@types/node@26.6.11)(webpack@5.113.0(@swc/core@1.16.22)(lightningcss@1.33.0)(postcss@8.5.33))
       '@pmmmwh/react-refresh-webpack-plugin':
         specifier: ^0.6.0
         version: 0.6.3(react-refresh@0.19.0)(type-fest@6.0.3)(webpack@5.113.0(@swc/core@1.16.22)(lightningcss@1.33.0)(postcss@8.5.33))
@@ -226,7 +226,7 @@ importers:
         version: 5.113.0(@swc/core@1.16.22)(lightningcss@1.33.0)(postcss@8.5.33)
       webpack-bundle-analyzer:
         specifier: ^5.0.0
-        version: 5.4.3(utf-8-validate@5.0.10)
+        version: 5.4.3
     devDependencies:
       '@commitlint/cli':
         specifier: ^21.0.0
@@ -248,7 +248,7 @@ importers:
         version: 2.14.2
       globals:
         specifier: ^17.0.0
-        version: 17.14.0
+        version: 17.15.0
       prettier:
         specifier: ^3.0.0
         version: 3.10.1
@@ -1319,8 +1319,8 @@ packages:
     resolution: {integrity: sha512-1pgFdhK3J2LeM+dVf2Pd424yHx2ou338lC0ErNP2hPx4j8eW1Sp0XqSjNxtk6Tc4Kr5wlWtSvz8cn2yb7/SG/w==}
     engines: {node: '>=20'}
 
-  globals@17.14.0:
-    resolution: {integrity: sha512-UtdkTVyAJePQv0J2M9Xe4L0ruNSDV314XiIJsADI2Zf40bcdAonE/D/OhAU8AT99oij9mhLByb+NvA3QWZYgCg==}
+  globals@17.15.0:
+    resolution: {integrity: sha512-OyBOdPnzu9B2lFpums9/4wcyNHx4haAxY2X5PgO9LqCvXJgKYMMr/1y4TU7om/vTy4eYqRsVes1ZTJEJYKap8Q==}
     engines: {node: '>=18'}
 
   globalthis@1.0.4:
@@ -1797,10 +1797,6 @@ packages:
     resolution: {integrity: sha512-kXs9Go0cah0qHVV2v389IXQLdLCeE1xfFtjOAF+iobu0OIoG1pje8At2vMHyaPMiPMnG/LWP50twML21eMcAag==}
     engines: {node: '>= 0.4'}
 
-  node-gyp-build@4.8.4:
-    resolution: {integrity: sha512-LA4ZjwlnUblHVgq0oBF3Jl/6h/Nvs5fzBLwdEF4nuxnFdsfajde4WfxtJr3CaiH+F6ewcIB/q4jQ4UzPyid+CQ==}
-    hasBin: true
-
   node-releases@2.0.65:
     resolution: {integrity: sha512-PfvofsGQ+MiOQIPkX9fU8ELUWmy5zL74CdQaph/ismKszfFkfwXaw0cGiwbwym2hT9k5+mdyl8O5WQ1MD8EHmA==}
     engines: {node: '>=18'}
@@ -2240,10 +2236,6 @@ packages:
   uri-js@4.4.1:
     resolution: {integrity: sha512-7rKUyy33Q1yc98pQ1DAmLtwX109F7TIfWlW1Ydo8Wl1ii1SeHieeh0HHfPeL2fMXK6z0s8ecKs9frCuLJvndBg==}
 
-  utf-8-validate@5.0.10:
-    resolution: {integrity: sha512-Z6czzLq4u8fPOyx7TU6X3dvUZVvoJmxSQ+IcrlmagKhilxlhZgxPK6C5Jqbkw1IDUmFTM+cz9QDnnLTwDz/2gQ==}
-    engines: {node: '>=6.14.2'}
-
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
@@ -2628,12 +2620,12 @@ snapshots:
       - typescript
       - vitest
 
-  '@faergeek/tiny-browser-hmr-webpack-plugin@1.2.7(@types/node@26.6.11)(utf-8-validate@5.0.10)(webpack@5.113.0(@swc/core@1.16.22)(lightningcss@1.33.0)(postcss@8.5.33))':
+  '@faergeek/tiny-browser-hmr-webpack-plugin@1.2.7(@types/node@26.6.11)(webpack@5.113.0(@swc/core@1.16.22)(lightningcss@1.33.0)(postcss@8.5.33))':
     dependencies:
       '@types/node': 26.6.11
       '@types/ws': 8.18.2
       webpack: 5.113.0(@swc/core@1.16.22)(lightningcss@1.33.0)(postcss@8.5.33)
-      ws: 8.23.0(utf-8-validate@5.0.10)
+      ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -3658,7 +3650,7 @@ snapshots:
     dependencies:
       ini: 6.0.0
 
-  globals@17.14.0: {}
+  globals@17.15.0: {}
 
   globalthis@1.0.4:
     dependencies:
@@ -4033,9 +4025,6 @@ snapshots:
       es-errors: 1.3.0
       object.entries: 1.1.9
       semver: 6.3.2
-
-  node-gyp-build@4.8.4:
-    optional: true
 
   node-releases@2.0.65: {}
 
@@ -4532,11 +4521,6 @@ snapshots:
     dependencies:
       punycode: 2.3.1
 
-  utf-8-validate@5.0.10:
-    dependencies:
-      node-gyp-build: 4.8.4
-    optional: true
-
   util-deprecate@1.0.2: {}
 
   verkit@0.5.0: {}
@@ -4545,7 +4529,7 @@ snapshots:
     dependencies:
       graceful-fs: 4.2.12
 
-  webpack-bundle-analyzer@5.4.3(utf-8-validate@5.0.10):
+  webpack-bundle-analyzer@5.4.3:
     dependencies:
       '@discoveryjs/json-ext': 0.6.3
       acorn: 8.19.0
@@ -4556,7 +4540,7 @@ snapshots:
       opener: 1.5.2
       picocolors: 1.1.1
       sirv: 3.0.2
-      ws: 8.23.0(utf-8-validate@5.0.10)
+      ws: 8.23.0
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -4652,9 +4636,7 @@ snapshots:
       string-width: 7.2.0
       strip-ansi: 7.2.0
 
-  ws@8.23.0(utf-8-validate@5.0.10):
-    optionalDependencies:
-      utf-8-validate: 5.0.10
+  ws@8.23.0: {}
 
   y18n@5.0.8: {}
 
